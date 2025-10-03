@@ -50,7 +50,7 @@ const Footer = () => {
 
         <div className="site-footer__bottom">
           <p className="site-footer__copyright">
-            © {currentYear} Frontend Paglu. All rights reserved.
+            © {currentYear} Zustbio. All rights reserved.
           </p>
           <p className="site-footer__credit">
             Made with <span className="site-footer__heart">❤️</span> for developers and designers

@@ -12,10 +12,10 @@ const Header = () => {
       <div className="site-header__container">
         <div className="site-header__brand">
           <div className="site-header__logo">
-            <span className="site-header__logo-text">FP</span>
+            <span className="site-header__logo-text">ZB</span>
           </div>
           <div className="site-header__brand-info">
-            <h1 className="site-header__brand-name">Frontend Paglu</h1>
+            <h1 className="site-header__brand-name">Zustbio</h1>
             <p className="site-header__tagline">Linear Gradient Generator</p>
           </div>
         </div>
