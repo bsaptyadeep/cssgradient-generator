@@ -1,0 +1,5 @@
+I need to convert this page to an awesome Website from where Developers and designers can check on linear gradient , 
+- need a SEO Friendly page with Header and Brand Logo "Frontend Paglu",
+- a footer that connects to my linkedin page 
+- Add some beautiful markdown information about important of linear gradient in design
+- Focus on very bold and attractive marketing design, SEO for linear gradient, CSS

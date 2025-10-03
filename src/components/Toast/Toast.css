@@ -1,0 +1,46 @@
+.toast {
+  position: fixed;
+  bottom: 32px;
+  left: 50%;
+  transform: translateX(-50%) translateY(100px);
+  background: #1f2937;
+  color: white;
+  padding: 14px 24px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 15px;
+  font-weight: 500;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+  z-index: 9999;
+  opacity: 0;
+  pointer-events: none;
+  transition: all 0.3s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+.toast--visible {
+  opacity: 1;
+  transform: translateX(-50%) translateY(0);
+  pointer-events: auto;
+}
+
+.toast svg {
+  color: #10b981;
+  flex-shrink: 0;
+}
+
+@media (max-width: 640px) {
+  .toast {
+    bottom: 24px;
+    left: 16px;
+    right: 16px;
+    transform: translateY(100px);
+    width: calc(100% - 32px);
+  }
+
+  .toast--visible {
+    transform: translateY(0);
+  }
+}
+
