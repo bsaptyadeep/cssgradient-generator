@@ -10,7 +10,7 @@ const Footer = () => {
         <div className="site-footer__main">
           <div className="site-footer__brand">
             <div className="site-footer__logo">
-              <span className="site-footer__logo-text">FP</span>
+              <span className="site-footer__logo-text">ZB</span>
             </div>
             <p className="site-footer__description">
               Creating beautiful gradients for the modern web, one color at a time.
