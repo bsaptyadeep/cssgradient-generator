@@ -1,5 +1,5 @@
 import React from 'react';
-import { Stop } from '../GradientEditor/types';
+import { Stop } from '@zustbio-ui/design-tools';
 import './Presets.css';
 
 type PresetsProps = {
