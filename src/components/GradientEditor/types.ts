@@ -27,7 +27,6 @@ export type GradientEditorProps = {
   initialStops?: Stop[];
   initialDirection?: number;
   onChange?: (state: { stops: Stop[]; direction: number }) => void;
-  onCopy?: () => void;
 };
 
 export type StopRowProps = {

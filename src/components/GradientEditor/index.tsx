@@ -2,7 +2,6 @@ import React, { useReducer, useEffect, useCallback } from 'react';
 import type { GradientEditorProps, Stop } from './types';
 import { defaultStops, gradientReducer, stopsToCssString } from './helpers';
 import StopRow from './features/StopRow';
-import CodeDisplay from './features/CodeDisplay';
 import './GradientEditor.css';
 
 /**
@@ -14,7 +13,6 @@ const GradientEditor = ({
   initialStops = defaultStops,
   initialDirection = 90,
   onChange,
-  onCopy,
 }: GradientEditorProps) => {
   const [state, dispatch] = useReducer(gradientReducer, {
     stops: initialStops,
@@ -62,17 +60,8 @@ const GradientEditor = ({
     )})`,
   };
 
-  const cssCode = `background: linear-gradient(${state.direction}deg, ${stopsToCssString(
-    state.stops
-  )});`;
-
-  const tailwindCode = `bg-[linear-gradient(${state.direction}deg,${stopsToCssString(
-    state.stops
-  ).replace(/ /g, '')})]`;
-
   return (
-    <div className="gradient-editor-container">
-      <div className="gradient-editor">
+    <div className="gradient-editor">
         <div className="gradient-editor__preview" style={gradientStyle} role="img" aria-label="Gradient preview" />
 
         <div className="gradient-editor__direction">
@@ -128,9 +117,6 @@ const GradientEditor = ({
           ))}
         </div>
       </div>
-
-      <CodeDisplay cssCode={cssCode} tailwindCode={tailwindCode} onCopy={onCopy} />
-    </div>
   );
 };
 
