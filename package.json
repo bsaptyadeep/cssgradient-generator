@@ -19,7 +19,7 @@
     "vite": "^7.1.7"
   },
   "dependencies": {
-    "@zustbio-ui/design-tools": "^1.0.1",
+    "@zustbio-ui/design-tools": "^1.1.0",
     "react": "^19.1.1",
     "react-dom": "^19.1.1"
   }

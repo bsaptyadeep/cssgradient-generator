@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import Header from './components/Header/Header';
 import Presets from './components/Presets/Presets';
+import CTA from './components/CTA/CTA';
 import Guide from './components/Guide/Guide';
 import Footer from './components/Footer/Footer';
 import Toast from './components/Toast/Toast';
@@ -60,6 +61,7 @@ export default function App() {
       </section>
 
       <Presets onSelectPreset={handlePresetSelect} />
+      <CTA />
       <Guide />
       <Footer />
       <Toast message={toastMessage} visible={toastVisible} />
